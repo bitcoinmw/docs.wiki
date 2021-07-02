@@ -1,0 +1,1 @@
+Placeholder for the BMW Wallet documentation.
