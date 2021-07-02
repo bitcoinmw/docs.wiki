@@ -1,6 +1,6 @@
 # Overview
 
-The BitcoinMW full node is a fork of the Grin full node. At the same time, as the codebase comes from Grin, the initial UTXO set comes from Bitcoin (BTC). 1 BTC at the time of the snapshot = 1 BMW. The Mainnet snapshot will be taken on Jan 3, 2022 at 18:00 UTC.
+The BitcoinMW full node is a fork of the Grin full node. At the same time, as the codebase comes from Grin, the initial UTXO set comes from Bitcoin (BTC). 1 BTC at the time of the snapshot = 1 BMW. The Mainnet snapshot will be taken on Jan 3, 2022 at 18:00 UTC and Mainnet will launch on Jan 6, 2022 at 18:00 UTC.
 
 Post fork, BitcoinMW has a slightly modified emission schedule (still maintaining Bitcoin's 21 million supply cap). For details on that, see emission schedule below.
 
