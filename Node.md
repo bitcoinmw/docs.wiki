@@ -10,6 +10,8 @@ BitcoinMW has Burn Kernels. See Snape479's [proposal to MWC](https://github.com/
 
 BitcoinMW has notarization. See Snape479's [proposal to Grin](https://github.com/snape479/proposals/blob/master/wip-0001.mediawiki) for more details on Notarization. A slightly modified version, to what was proposed for MWC was implemented in BitcoinMW, as only a single notarization is allowed in the Coinbase Kernel.
 
+BitcoinMW supports TOR and in fact, requires it. All connections are made with TOR by default. For cases where a regular TCP/IP connection is needed, it can be done via the peers_preferred/peers_allowed interface. This may be needed for mining pools to connect to one another and to reduce latency.
+
 # Setup/Build/Running
 
 ## Supported Platforms
