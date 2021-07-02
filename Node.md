@@ -8,7 +8,7 @@ All transactions in BitcoinMW are NIT transactions. See Gary Yu's [paper](https:
 
 BitcoinMW has Burn Kernels. See Snape479's [proposal to MWC](https://github.com/snape479/proposals/blob/master/mip-0001.mediawiki) for more details on Burn Kernels.
 
-BitcoinMW has notarization. See Snape479's [proposal to Grin](https://github.com/snape479/proposals/blob/master/wip-0001.mediawiki) for more details on Notarization. A slightly modified version, to what was proposed was implemented as only a single notarization is allowed in the Coinbase Kernel.
+BitcoinMW has notarization. See Snape479's [proposal to Grin](https://github.com/snape479/proposals/blob/master/wip-0001.mediawiki) for more details on Notarization. A slightly modified version, to what was proposed for MWC was implemented in BitcoinMW, as only a single notarization is allowed in the Coinbase Kernel.
 
 # Setup/Build/Running
 
