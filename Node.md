@@ -118,9 +118,21 @@ bmw client --help
 
 # Logging
 
+Currently BitcoinMW has a log file that is stored in the same directory as bmw-server.toml file. By default this is in ~/.bmw/main/bmw-server.log. In future versions we hope to support multiple additional logging options including (multiple logs: request log, stats log, main log, messaging uploads, etc).
+
 # APIs
 
+Currently the grin apis (both owner and foreign) are supported. Four foreign APIs have been added (get_btc_address_status, scan, get_kernels, get_all_kernels). One of the tasks is to create documentation for all of these APIs. It will be held in the wiki and maintained as such with both existing APIs and the newly added APIs. Breifly, get_btc_address_status is used by the wallet to query claim status of addresses. The rustdoc comments explain it and the wallet code can be viewed to understand it better. scan is used by the wallet as an optimized way to get all data needed to update in a single request (or series of requests if much data is needed). It improves performance of the wallet scan function (which is now built into the other commands and never needs to be called) greatly. Get all kernels is used to check the entire list of kernels. It makes checking notarizations easier, but is really just a utility function. And the get_kernels function is just a batch form of the get_kernel function. Another optimization was to request all kernels at once as opposed to just one at a time. That helped improve scan performance as well. As previously mentioned, full documentation in wiki format will be forthcoming.
+
 # Tests
+
+Running the test suite is done with the following command:
+
+```
+cargo test --all
+```
+
+This command must be ran before any checkin. Testing is important and automated testing is vital to the success of the project. Additional tests are always greatly appreciated.
 
 # Build Pipeline
 
