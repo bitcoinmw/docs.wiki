@@ -136,8 +136,29 @@ This command must be ran before any checkin. Testing is important and automated 
 
 # Build Pipeline
 
+The Azure build pipeline is used for continuous integration. The pipes can be viewed [here](https://dev.azure.com/bitcoinmw/bitcoinmw/_build).
+
 # Mining
 
-# Todo
+One of the major improvements with NIT is that the wallet does not need to be connected in order to mine. All that's needed is an address. The address is specified in bmw-server.toml in the stratum mining config section under the recipient_address parameter. Make sure to modify that parameter with the address of your wallet. You can get the address of the bmw_wallet with the following command:
+
+```
+# bmw-wallet address
+```
+Your wallet will pickup the newly minted coinbase outputs via the scan function.
+
+As with grin, a separate binary is used to mine. Currently supported miners are: lolminer, grin-miner, and gminer.
+
+We will be coming out with a more detailed mining guide shortly.
+
+# TODO
+
+There is much to do with BitcoinMW. Some ideas:
+1.) Performance improvements (possibly a rewrite like with the bmw_wallet is needed)
+2.) Improve documentation
+3.) More code coverage
+4.) More automation like code coverage stats
+5.) Better support for multi-sig (needed in node? Or can it be done in the wallet?)
+6.) Direct support for block exploring
 
 
