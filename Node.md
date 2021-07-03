@@ -159,10 +159,15 @@ We will be coming out with a more detailed mining guide shortly.
 
 There is much to do with BitcoinMW. Some ideas:
 1.) Performance improvements (possibly a rewrite like with the bmw_wallet is needed)
+
 2.) Improve documentation
+
 3.) More code coverage
+
 4.) More automation like code coverage stats
+
 5.) Better support for multi-sig (needed in node? Or can it be done in the wallet?)
+
 6.) Direct support for block exploring
 
 
