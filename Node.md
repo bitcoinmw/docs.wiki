@@ -158,6 +158,7 @@ We will be coming out with a more detailed mining guide shortly.
 # TODO
 
 There is much to do with BitcoinMW. Some ideas:
+
 1.) Performance improvements (possibly a rewrite like with the bmw_wallet is needed)
 
 2.) Improve documentation
