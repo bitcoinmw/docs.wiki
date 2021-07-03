@@ -140,7 +140,7 @@ This command must be ran before any checkin. Testing is important and automated 
 
 # Build Pipeline
 
-The Azure build pipeline is used for continuous integration. The pipes can be viewed [here](https://dev.azure.com/bitcoinmw/bitcoinmw/_build).
+The Azure build pipeline is used for continuous integration. The pipelines can be viewed [here](https://dev.azure.com/bitcoinmw/bitcoinmw/_build).
 
 # Mining
 
