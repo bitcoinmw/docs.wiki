@@ -96,6 +96,8 @@ assuming you are running from the root directory of your BitcoinMW installation.
 
 You can then run `bmw` directly (try `bmw help` for more options).
 
+If you don't want to build bmw, you can always download the latest binaries from the release page: https://github.com/bitcoinmw/bitcoinmw/releases.
+
 # Emission schedule
 
 For a full understanding of the emission schedule, review the [consensus.rs](https://github.com/bitcoinmw/bitcoinmw/blob/master/core/src/consensus.rs) file. Briefly, the goal in BitcoinMW was to maintain the Bitcoin 21 million supply cap. That is sacrosanct. However, there are concerns about the emissions going to 0 after the last halving. Even well before that, the emissions in BTC will be negligible. Our proposed solution is a 1,000 year tail emission schedule. To do that we need to start with the 3.125 coin per 10 minute era on launch. The coins that would have been part of the rest of the 6.25 coin per 10 minute era are used for the tail emission. At the end of the 1,000 year period, the nodes will shut down. Future generations can decide how to handle that. 
